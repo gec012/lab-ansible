@@ -1,4 +1,4 @@
 # Archivo gestionado por Ansible, no editar a mano
 server_tokens off;
 add_header X-Servidor "{{ ansible_facts['hostname'] }}" always;
-add_header X-Curso "{{ curso_nombre }}" always;
+add_header X-Curso "{{ nginx_curso_nombre }}" always;

@@ -2,7 +2,7 @@
 <html lang="es">
 <head><meta charset="utf-8"><title>{{ ansible_facts['hostname'] }}</title></head>
 <body>
-  <h1>{{ mensaje_bienvenida }} {{ ansible_facts['hostname'] }}</h1>
+  <h1>{{ nginx_mensaje_bienvenida }} {{ ansible_facts['hostname'] }}</h1>
   <p>IP: {{ ansible_facts['default_ipv4']['address'] }}</p>
   <p>Sistema: {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_version'] }}</p>
   <p>Configurado con Ansible</p>
