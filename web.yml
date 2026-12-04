@@ -19,3 +19,11 @@
         permanent: true
         immediate: true
         state: enabled
+
+    - name: Publicar página propia de cada servidor
+      ansible.builtin.template:
+        src: index.html.j2
+        dest: /usr/share/nginx/html/index.html
+        owner: root
+        group: root
+        mode: "0644"
