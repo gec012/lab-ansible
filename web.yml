@@ -27,3 +27,18 @@
         owner: root
         group: root
         mode: "0644"
+
+    - name: Configuración propia de nginx
+      ansible.builtin.template:
+        src: lab.conf.j2
+        dest: /etc/nginx/conf.d/lab.conf
+        owner: root
+        group: root
+        mode: "0644"
+      notify: Recargar nginx
+
+  handlers:
+    - name: Recargar nginx
+      ansible.builtin.service:
+        name: nginx
+        state: reloaded
