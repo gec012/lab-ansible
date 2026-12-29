@@ -1,0 +1,6 @@
+hardening_ssh_permit_root_login: "no"
+hardening_ssh_password_auth: "no"
+hardening_ssh_max_auth_tries: 4
+hardening_firewall_servicios_cerrados:
+  - cockpit
+  - dhcpv6-client

@@ -1,0 +1,4 @@
+- name: Recargar sshd
+  ansible.builtin.service:
+    name: sshd
+    state: reloaded
